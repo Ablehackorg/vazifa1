@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Job Application</h2>
+    <form>
+      <!-- Full Name -->
+      <div class="row">
+        <div>
+          <label>First Name</label>
+          <input type="text" required>
+        </div>
+        <div>
+          <label>Middle Name</label>
+          <input type="text">
+        </div>
+        <div>
+          <label>Last Name</label>
+          <input type="text" required>
+        </div>
+      </div>
+
+      <!-- Body Size -->
+      <div class="row">
+        <div>
+          <label>Height</label>
+          <input type="text">
+        </div>
+        <div>
+          <label>Weight</label>
+          <input type="text">
+        </div>
+      </div>
+
+      <!-- Birth Date -->
+      <label>Birth Date</label>
+      <div class="row">
+        <select>
+          <option>Select Month</option>
+        </select>
+        <select>
+          <option>Select Day</option>
+        </select>
+        <select>
+          <option>Select Year</option>
+        </select>
+      </div>
+
+      <!-- Family Status -->
+      <label>Family Status</label>
+      <div class="radio-group">
+        <label><input type="radio" name="status"> Divorced</label>
+        <label><input type="radio" name="status"> Married</label>
+        <label><input type="radio" name="status"> Single</label>
+        <label><input type="radio" name="status"> Other</label>
+      </div>
+
+      <!-- Address -->
+      <label>Street Address</label>
+      <input type="text">
+      <label>Street Address Line 2</label>
+      <input type="text">
+      <div class="row">
+        <div>
+          <label>City</label>
+          <input type="text">
+        </div>
+        <div>
+          <label>State/Province</label>
+          <input type="text">
+        </div>
+      </div>
+      <label>Postal / Zip Code</label>
+      <input type="text">
+
+      <!-- Contact -->
+      <div class="row">
+        <div>
+          <label>Email Address</label>
+          <input type="email">
+        </div>
+        <div>
+          <label>Phone Number</label>
+          <input type="tel">
+        </div>
+      </div>
+      <label>LinkedIn</label>
+      <input type="url">
+
+      <!-- Education -->
+      <label>Education</label>
+      <select>
+        <option>Select</option>
+      </select>
+      <label>Experience</label>
+      <select>
+        <option>Select</option>
+      </select>
+
+      <!-- Position -->
+      <div class="row">
+        <div>
+          <label>Position Applied</label>
+          <select>
+            <option>Select</option>
+          </select>
+        </div>
+        <div>
+          <label>How did you hear about us?</label>
+          <select>
+            <option>Select</option>
+          </select>
+        </div>
+      </div>
+      <label>Available Start Date</label>
+      <input type="date">
+
+      <!-- Skills Table -->
+      <label>Computer Skills</label>
+      <table>
+        <tr>
+          <th>Skill</th>
+          <th>Beginner</th>
+          <th>Elementary</th>
+          <th>Advanced</th>
+          <th>Expert</th>
+        </tr>
+        <tr>
+          <td>Excel</td>
+          <td><input type="radio" name="excel"></td>
+          <td><input type="radio" name="excel"></td>
+          <td><input type="radio" name="excel"></td>
+          <td><input type="radio" name="excel"></td>
+        </tr>
+        <tr>
+          <td>Word</td>
+          <td><input type="radio" name="word"></td>
+          <td><input type="radio" name="word"></td>
+          <td><input type="radio" name="word"></td>
+          <td><input type="radio" name="word"></td>
+        </tr>
+        <tr>
+          <td>PowerPoint</td>
+          <td><input type="radio" name="ppt"></td>
+          <td><input type="radio" name="ppt"></td>
+          <td><input type="radio" name="ppt"></td>
+          <td><input type="radio" name="ppt"></td>
+        </tr>
+        <tr>
+          <td>Programming Language</td>
+          <td><input type="radio" name="prog"></td>
+          <td><input type="radio" name="prog"></td>
+          <td><input type="radio" name="prog"></td>
+          <td><input type="radio" name="prog"></td>
+        </tr>
+      </table>
+
+      <!-- English -->
+      <label>Ability (English Language)</label>
+      <div class="radio-group">
+        <label><input type="radio" name="english"> Poor</label>
+        <label><input type="radio" name="english"> Fair</label>
+        <label><input type="radio" name="english"> Good</label>
+        <label><input type="radio" name="english"> Very Good</label>
+        <label><input type="radio" name="english"> Excellent</label>
+      </div>
+
+      <!-- Uploads -->
+      <label>Applicant Documents/Certifications</label>
+      <div class="upload-box">Browse Files</div>
+      <label>Upload Your Resume</label>
+      <div class="upload-box">Browse Files</div>
+      <label>Cover Letter</label>
+      <textarea rows="5"></textarea>
+
+      <!-- Submit -->
+      <button type="submit">Apply</button>
+    </form>
+  </div>
+</body>
+</html>
